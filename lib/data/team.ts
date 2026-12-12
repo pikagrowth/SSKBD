@@ -24,18 +24,6 @@ export const team: TeamMember[] = [
     image: "https://res.cloudinary.com/YOUR_CLOUD_NAME/image/upload/v1/team/tanaji-shelar.jpg"
   },
   {
-    name: "Karna Shankar Shelar",
-    role: "Operations",
-    bio: "Working alongside the operations team, Karna focuses on construction quality and day-to-day site supervision, ensuring every stage meets Shree Samarth Krupa Builders & Developers's build standards.",
-    image: "https://res.cloudinary.com/YOUR_CLOUD_NAME/image/upload/v1/team/karna-shelar.jpg"
-  },
-  {
-    name: "Ninad Mumbaikar",
-    role: "Administration",
-    bio: "Managing documentation, compliance, and regulatory coordination, Ninad ensures every Shree Samarth Krupa Builders & Developers project is backed by clean paperwork and legal clarity for buyers.",
-    image: "https://res.cloudinary.com/YOUR_CLOUD_NAME/image/upload/v1/team/ninad-mumbaikar.jpg"
-  },
-  {
     name: "Krishna Patil",
     role: "Sales",
     bio: "The primary point of contact for prospective buyers, Krishna manages site visits, client queries, and closings, bridging Shree Samarth Krupa Builders & Developers's projects with the families who'll call them home.",
